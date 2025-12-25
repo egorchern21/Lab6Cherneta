@@ -1,0 +1,62 @@
+.card {
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.city {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.country {
+  opacity: 0.8;
+  font-weight: 600;
+}
+
+.desc {
+  opacity: 0.9;
+  margin-top: 6px;
+  text-transform: capitalize;
+}
+
+.temp {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.item {
+  padding: 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  display: grid;
+  gap: 6px;
+}
+
+.item span {
+  opacity: 0.85;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

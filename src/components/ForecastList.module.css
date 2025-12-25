@@ -1,0 +1,60 @@
+.block {
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.title {
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.card {
+  padding: 12px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  display: grid;
+  gap: 8px;
+}
+
+.date {
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.temp {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.desc {
+  opacity: 0.9;
+  text-transform: capitalize;
+}
+
+.meta {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

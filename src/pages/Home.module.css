@@ -1,0 +1,44 @@
+.wrap {
+  display: grid;
+  gap: 14px;
+}
+
+.h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.p {
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: grid;
+  gap: 12px;
+}
+
+.label {
+  font-weight: 700;
+}
+
+.hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  opacity: 0.95;
+}
+
+.hints button {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  border-radius: 12px;
+  padding: 8px 10px;
+  cursor: pointer;
+}

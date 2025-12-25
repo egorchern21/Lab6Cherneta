@@ -1,0 +1,30 @@
+.wrap {
+  display: grid;
+  gap: 14px;
+}
+
+.h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: grid;
+  gap: 12px;
+}
+
+.ul {
+  margin: 0;
+  padding-left: 18px;
+  opacity: 0.95;
+  line-height: 1.6;
+}
+
+.p {
+  margin: 0;
+  opacity: 0.9;
+}
